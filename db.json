@@ -1,0 +1,106 @@
+{
+  "topBar": {
+    "appTitle": "荣顺智能助手",
+    "helpButtonLabel": "使用说明"
+  },
+  "hero": {
+    "subtitle": "今天，让我们开始吧"
+  },
+  "sections": {
+    "overview": {
+      "title": "今日概览",
+      "primaryActionLabel": "查看任务"
+    },
+    "todayTasks": {
+      "title": "今日任务",
+      "moreLabel": "更多",
+      "emptyTitle": "今天还没有待办任务。",
+      "emptySubtitle": "去创建一个新任务吧！"
+    },
+    "quickNotes": {
+      "title": "快捷便签",
+      "moreLabel": "更多",
+      "emptyTitle": "还没有便签",
+      "emptySubtitle": "去记录你的想法吧！"
+    },
+    "tips": {
+      "title": "效率小贴士",
+      "changeLabel": "换一条",
+      "emptyTitle": "暂时没有可用的小贴士。"
+    },
+    "learning": {
+      "title": "学习资源",
+      "moreLabel": "更多",
+      "description": "探索生产力、时间管理、习惯建设等专业学习资源",
+      "entryTitle": "进入学习中心",
+      "entrySubtitle": "阅读精选文章和最佳实践"
+    },
+    "ctaPomodoro": {
+      "label": "开始专注"
+    }
+  },
+  "carousel": [
+    {
+      "id": "welcome",
+      "title": "欢迎使用荣顺智能助手",
+      "description": "您的个人生产力助手，帮助您高效管理任务和时间",
+      "backgroundColor": "linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/welcome.jpg",
+      "icon": "Zap",
+      "slotId": "HOME_BANNER_WELCOME",
+      "disable": true
+    },
+    {
+      "id": "tasks",
+      "title": "智能任务管理",
+      "description": "创建、分类、追踪您的任务，按优先级有序完成",
+      "backgroundColor": "linear-gradient(135deg, rgba(240, 147, 251, 0.9) 0%, rgba(245, 87, 108, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/tasks.jpg",
+      "icon": "Target",
+      "slotId": "HOME_BANNER_TASKS",
+      "disable": true
+    },
+    {
+      "id": "pomodoro",
+      "title": "番茄工作法",
+      "description": "使用科学的时间管理技巧，提高工作效率",
+      "backgroundColor": "linear-gradient(135deg, rgba(79, 172, 254, 0.9) 0%, rgba(0, 242, 254, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/pomodoro.jpg",
+      "icon": "Clock",
+      "slotId": "HOME_BANNER_POMODORO",
+      "disable": true
+    },
+    {
+      "id": "habits",
+      "title": "习惯追踪",
+      "description": "记录日常习惯，坚持打卡，养成好习惯",
+      "backgroundColor": "linear-gradient(135deg, rgba(67, 233, 123, 0.9) 0%, rgba(56, 249, 215, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/habits.jpg",
+      "icon": "TrendingUp",
+      "slotId": "HOME_BANNER_HABITS",
+      "disable": true
+    },
+    {
+      "id": "tips",
+      "title": "效率小贴士",
+      "description": "学习专业的生产力技巧和最佳实践",
+      "backgroundColor": "linear-gradient(135deg, rgba(250, 112, 154, 0.9) 0%, rgba(254, 225, 64, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/tips.jpg",
+      "icon": "Lightbulb",
+      "slotId": "HOME_BANNER_TIPS",
+      "disable": true
+    },
+    {
+      "id": "resources",
+      "title": "学习资源",
+      "description": "获取精选的文章、项目和学习资料",
+      "backgroundColor": "linear-gradient(135deg, rgba(48, 207, 208, 0.9) 0%, rgba(51, 8, 103, 0.9) 100%)",
+      "backgroundImage": "/images/carousel/resources.jpg",
+      "icon": "BookOpen",
+      "slotId": "HOME_BANNER_RESOURCES",
+      "disable": true
+    }
+  ]
+}
+
+
